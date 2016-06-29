@@ -1,0 +1,1 @@
+Event represents an event. 
