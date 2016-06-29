@@ -1,5 +1,5 @@
 # Component
-   Component is a base class for all entities in the Scene. They do not accomplish much in themselves, but they act as containers for Properties, which add all their real functionality. Some good examples are things like particle systems, meshes and textures, colliders. They are scriptable as well. You can add event listeners to them and trigger events on them. 
+   Component is a base class for all entities in the Scene. They do not accomplish much in themselves, but they act as containers for Properties, which add all their real functionality. They are scriptable as well. You can add event listeners to them and trigger events on them. 
    Components are identified by their tags. You can add them, remove and check whether a component has one. 
 
 ## Children
